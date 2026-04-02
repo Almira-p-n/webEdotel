@@ -1,0 +1,39 @@
+body {
+    background-color: rgb(246, 241, 235); /* #F6F1EB */
+}
+
+/* menu navbar */
+header.header {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    padding: 10px 10px;
+    width: 100%;
+    top: -0.5em;
+    left: 0;
+    z-index: 99999;
+    align-items: center;
+    background-color: rgb(122, 31, 31); /* warna background header transparant #7A1F1F */
+}
+
+.ul-navbar{
+    display: flex;
+    gap: 125px;
+    justify-content: center;
+}
+
+.li-navbar {
+    list-style-type: none;
+    margin: 5px;
+    padding: 5px;
+}
+
+.menu {
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    font-size: 20px;
+    font-weight: 700;
+    flex-direction: column;
+    color: rgb(255, 255, 255);
+}
